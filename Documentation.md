@@ -1,4 +1,5 @@
 A documentação do projeto se encontra nas seguintes versões e datas:
+* [1.5.0 - 2019-08-26](https://github.com/JGabrielGruber/PP-UnC/blob/master/doc/2019-08-26-documentacao.pdf)
 * [1.4.0 - 2019-08-24](https://github.com/JGabrielGruber/PP-UnC/blob/master/doc/2019-08-24-documentacao.pdf)
 * [1.3.0 - 2019-08-19](https://github.com/JGabrielGruber/PP-UnC/blob/master/doc/2019-08-19-documentacao.pdf)
 * [1.2.0 - 2019-08-18](https://github.com/JGabrielGruber/PP-UnC/blob/master/doc/2019-08-18-documentacao.pdf)
